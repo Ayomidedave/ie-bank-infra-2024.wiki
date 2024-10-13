@@ -1,0 +1,2 @@
+#Introduction
+The IE Bank Corp software is a platform that allows to manage customer accounts. This helps in creating, updating, and deleting accounts and stores in the database. This allows to improve user experience, easy to use, and scalability of the system.
